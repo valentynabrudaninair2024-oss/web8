@@ -1,0 +1,44 @@
+.hero {
+  margin-bottom: 126px;
+}
+
+.hero__inner {
+  display: flex;
+  gap: 38px;
+}
+
+.hero__left {
+  padding-top: 60px;
+  min-width: 477px;
+}
+
+.hero__title {
+  font-size: 77px;
+  font-weight: 700;
+  line-height: 82.8px;
+  margin-bottom: 27px;
+}
+
+.hero__subtitle {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30.6px;
+  margin-bottom: 79px;
+}
+
+.hero__text {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  margin-bottom: 27px;
+}
+
+.hero__button {
+  color: #FFF;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 25.2px;
+  padding: 17px 30px;
+  background-color: #000;
+  border-radius: 100px;
+}
